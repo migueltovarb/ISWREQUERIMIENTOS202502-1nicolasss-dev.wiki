@@ -1,1 +1,6 @@
-Welcome to the ISWREQUERIMIENTOS202502-1nicolasss-dev wiki!
+# Sistema de Gestión Veterinaria
+
+**Versión:** 1.0  
+**Fecha:** Octubre 2025  
+**Autores:**  
+- Nicolás Alejandro Díaz Acosta  

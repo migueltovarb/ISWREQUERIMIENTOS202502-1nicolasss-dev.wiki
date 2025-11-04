@@ -1,4 +1,4 @@
-# Requerimientos Funcionales Corregidos (Unificados con Validaciones)
+# Requerimientos Funcionales Corregidos
 
 ## Autenticación y Seguridad
 

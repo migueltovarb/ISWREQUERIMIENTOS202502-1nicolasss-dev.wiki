@@ -1,95 +1,120 @@
-# Requerimientos
+Requerimientos Funcionales Corregidos (Unificados con Validaciones)
+Autenticación y Seguridad
 
-## Autenticación y Seguridad
-- **RF-001**: Autenticación de usuarios con credenciales (correo/usuario y contraseña)
-- **RF-002**: Política de contraseñas seguras (mínimo 8 caracteres, mayúscula, minúscula, número y carácter especial)
-- **RF-003**: Recuperación de contraseña mediante enlace temporal al correo
-- **RF-004**: Cierre automático de sesión después de 30 minutos de inactividad
-- **RF-005**: Gestión de roles de usuario (Administrador, Veterinario, Personal Administrativo, Propietario)
+    RF-001: El sistema debe permitir a los usuarios autenticarse con credenciales (correo/usuario y contraseña)
 
-## Gestión de Propietarios
-- **RF-006**: Registrar propietarios con información completa (nombre, documento único, teléfono, correo único, dirección opcional)
-- **RF-007**: Modificar información del propietario (excepto documento de identidad)
-- **RF-008**: Validar unicidad de documento y correo electrónico
+    RF-002: El sistema debe permitir recuperar contraseñas olvidadas mediante envío de enlace temporal al correo registrado
 
-## Gestión de Mascotas
-- **RF-009**: Registrar mascotas con información básica y asociación a propietario único
-- **RF-010**: Modificar información de mascotas
-- **RF-011**: Transferir titularidad de mascota entre propietarios manteniendo historial
+    RF-003: El sistema debe gestionar sesiones de usuario con cierre automático después de 30 minutos de inactividad
 
-## Gestión de Citas
-- **RF-012**: Agendar citas seleccionando propietario, mascota, servicio, veterinario, fecha y hora
-- **RF-013**: Visualizar calendario por veterinario con disponibilidad en tiempo real
-- **RF-014**: Validar automáticamente disponibilidad del veterinario y evitar doble reserva
-- **RF-015**: Agendar citas el mismo día con mínimo 2 horas de anticipación
-- **RF-016**: Reprogramar citas con mínimo 12 horas de anticipación
-- **RF-017**: Cancelar citas con mínimo 6 horas de anticipación
-- **RF-018**: Registrar emergencias sin validación de horario ni disponibilidad
-- **RF-019**: Priorización automática de servicios (Emergencias > Cirugías > Servicios médicos > Peluquería > Venta de productos)
-- **RF-020**: Gestionar lista de espera con notificación por prioridad
-- **RF-021**: Marcar inasistencia con motivo y registro temporal
+    RF-004: El sistema debe gestionar roles y permisos de usuario (Administrador, Veterinario, Personal Administrativo, Propietario)
 
-## Notificaciones
-- **RF-022**: Enviar notificaciones automáticas (confirmación, recordatorio, cancelación, resultados)
-- **RF-023**: Configurar canal de notificación preferido por propietario (WhatsApp, SMS, Email)
-- **RF-024**: Registrar log de notificaciones enviadas
+Gestión de Propietarios
 
-## Historial Clínico
-- **RF-025**: Registrar historiales clínicos completos (diagnóstico, tratamiento, vacunas, procedimientos, evolución)
-- **RF-026**: Adjuntar archivos al historial clínico (PDF, JPG, PNG hasta 10MB)
-- **RF-027**: Consultar historial clínico completo de mascotas por propietario
-- **RF-028**: Mantener auditoría inmutable de cambios en historial clínico
+    RF-005: El sistema debe permitir registrar propietarios (nombre: 3-100 caracteres, documento único: máx 20 caracteres, teléfono: 7-15 dígitos, correo único con formato válido, dirección opcional: máx 200 caracteres)
 
-## Pagos y Facturación
-- **RF-029**: Registrar pagos con información completa (monto, tipo, fecha, referencia)
-- **RF-030**: Tokenización de datos de tarjeta (solo últimos 4 dígitos)
-- **RF-031**: Generar factura PDF con desglose completo
-- **RF-032**: Mantener historial de pagos consultable
+    RF-006: El sistema debe permitir modificar información de propietarios (excepto documento de identidad, validando unicidad de correo)
 
-## Gestión de Productos
-- **RF-033**: Gestionar catálogo de productos con información completa y SKU único
-- **RF-034**: Categorizar productos (Medicamentos, Alimentos, Accesorios, Higiene, Juguetes, Otros)
+    RF-007: El sistema debe permitir consultar información de propietarios con filtros y búsquedas
 
-## Gestión de Inventario
-- **RF-035**: Registrar entradas de inventario con información de proveedor y vencimiento
-- **RF-036**: Control automático de salidas por ventas
-- **RF-037**: Mantener stock actual con indicadores (disponible, mínimo, reservado)
-- **RF-038**: Alertar cuando stock esté por debajo del mínimo
-- **RF-039**: Alertar productos próximos a vencer (30 días antes)
-- **RF-040**: Permitir ajustes de inventario con justificación y auditoría
+Gestión de Mascotas
 
-## Proceso de Venta
-- **RF-041**: Registrar ventas seleccionando cliente, productos y método de pago
-- **RF-042**: Validar stock disponible antes de confirmar venta
-- **RF-043**: Calcular automáticamente subtotal, descuentos, impuestos y total
-- **RF-044**: Aplicar descuentos con justificación
-- **RF-045**: Asociar ventas a citas específicas o venta directa
-- **RF-046**: Generar ticket/factura de venta en PDF
+    RF-008: El sistema debe permitir registrar mascotas (nombre: 2-50 caracteres, especie, raza, edad numérica ≥0, peso numérico positivo opcional, sexo opcional, observaciones opcionales: máx 300 caracteres) asociadas a un único propietario
 
-## Gestión de Proveedores
-- **RF-047**: Gestionar proveedores con información completa y NIT/RFC único
-- **RF-048**: Asociar productos con proveedores para trazabilidad
+    RF-009: El sistema debe permitir modificar información de mascotas (excepto propietario original)
 
-## Reportes
-- **RF-049**: Generar reportes de citas, servicios, pacientes y veterinarios con filtros
-- **RF-050**: Generar reportes de inventario (stock, vencimientos, movimientos)
-- **RF-051**: Generar reportes de ventas por producto, categoría y período
-- **RF-052**: Generar reportes financieros (utilidad, costos vs ingresos)
-- **RF-053**: Exportar reportes en formato PDF y Excel
+    RF-010: El sistema debe permitir transferir mascotas entre propietarios manteniendo historial de transferencias
 
-## Gestión de Servicios
-- **RF-054**: Gestionar servicios veterinarios (Consulta, Vacunación, Desparasitación, Cirugía, Control peso, Peluquería, Venta)
-- **RF-055**: Definir duración específica por servicio en minutos
-- **RF-056**: Activar/desactivar servicios sin eliminarlos
+Gestión de Citas
 
-## Respaldo y Administración
-- **RF-057**: Ejecutar respaldo automático diario de base de datos
-- **RF-058**: Permitir recuperación manual de respaldos
-- **RF-059**: Gestionar usuarios (crear, modificar, desactivar)
+    RF-011: El sistema debe permitir agendar citas (seleccionando propietario, mascota, servicio, veterinario, fecha y hora) validando disponibilidad en tiempo real
 
----
+    RF-012: El sistema debe permitir visualizar agenda y disponibilidad por veterinario en calendario visual
 
-## Resumen Final
-- **Total Requerimientos Funcionales**: 59
-- **Categorías**: 14
-- **Estado**: Corregido y Unificado
+    RF-013: El sistema debe permitir reprogramar citas con mínimo 12 horas de anticipación
+
+    RF-014: El sistema debe permitir cancelar citas con mínimo 6 horas de anticipación
+
+    RF-015: El sistema debe permitir registrar emergencias sin validación de horario ni disponibilidad
+
+    RF-016: El sistema debe gestionar lista de espera notificando según prioridad (Emergencias > Cirugías > Servicios médicos > Peluquería > Venta de productos)
+
+    RF-017: El sistema debe permitir registrar inasistencias con motivo y timestamp
+
+Notificaciones
+
+    RF-018: El sistema debe enviar notificaciones automáticas (confirmación al agendar, recordatorio 1-2 días antes, cancelación/reprogramación, resultados disponibles)
+
+    RF-019: El sistema debe permitir configurar preferencias de notificación (canal preferido: WhatsApp, SMS o Email)
+
+Historial Clínico
+
+    RF-020: El sistema debe permitir registrar historiales clínicos (fecha, diagnóstico, tratamiento, vacunas, procedimientos, evolución, veterinario responsable)
+
+    RF-021: El sistema debe permitir consultar historiales clínicos completos de mascotas por propietario
+
+    RF-022: El sistema debe permitir adjuntar archivos al historial clínico (PDF, JPG, PNG máx 10MB) manteniendo auditoría inmutable de cambios
+
+Pagos y Facturación
+
+    RF-023: El sistema debe permitir registrar pagos (monto, tipo: Efectivo/Tarjeta/Transferencia, fecha, referencia/comprobante) con tokenización para tarjetas (solo últimos 4 dígitos)
+
+    RF-024: El sistema debe generar facturas PDF (fecha, propietario, mascota, servicios, productos, subtotal, impuestos, total)
+
+    RF-025: El sistema debe mantener historial de pagos consultable por propietario y personal administrativo
+
+Gestión de Productos
+
+    RF-026: El sistema debe gestionar catálogo de productos (nombre, código SKU único, categoría, descripción, marca, presentación, precio compra, precio venta)
+
+    RF-027: El sistema debe categorizar productos (Medicamentos, Alimentos, Accesorios, Higiene, Juguetes, Otros)
+
+Gestión de Inventario
+
+    RF-028: El sistema debe gestionar entradas de inventario (producto, cantidad, precio compra, proveedor, lote, fecha vencimiento)
+
+    RF-029: El sistema debe controlar niveles de stock (disponible, mínimo, reservado) con alertas cuando stock < mínimo configurado
+
+    RF-030: El sistema debe gestionar salidas de inventario automáticamente al realizar ventas
+
+    RF-031: El sistema debe alertar sobre inventario (productos próximos a vencer 30 días antes, ajustes con justificación y auditoría)
+
+Proceso de Venta
+
+    RF-032: El sistema debe permitir registrar ventas (cliente opcional, productos + cantidad, método de pago) validando stock disponible
+
+    RF-033: El sistema debe procesar transacciones de venta (cálculo automático de subtotal, descuentos, impuestos, total) con aplicación de descuentos justificados
+
+    RF-034: El sistema debe generar comprobantes de venta en PDF asociados a citas específicas o venta directa
+
+Gestión de Proveedores
+
+    RF-035: El sistema debe gestionar información de proveedores (nombre, NIT/RFC único, teléfono, correo, dirección, contacto)
+
+    RF-036: El sistema debe asociar productos con proveedores para trazabilidad
+
+Reportes
+
+    RF-037: El sistema debe generar reportes de citas y servicios (filtros por fecha, estado, servicio, veterinario, mascota, pago)
+
+    RF-038: El sistema debe generar reportes de inventario (stock actual, productos por vencer, bajo mínimo, movimientos)
+
+    RF-039: El sistema debe generar reportes de ventas (por producto, categoría, período, más vendidos)
+
+    RF-040: El sistema debe generar reportes financieros (utilidad por producto/período, costos vs ingresos)
+
+    RF-041: El sistema debe exportar reportes en formato PDF y Excel
+
+Gestión de Servicios
+
+    RF-042: El sistema debe gestionar servicios veterinarios (Consulta, Vacunación, Desparasitación, Cirugía, Control peso, Peluquería, Venta productos)
+
+    RF-043: El sistema debe configurar servicios (duración específica en minutos, activar/desactivar sin eliminarlos)
+
+Respaldo y Administración
+
+    RF-044: El sistema debe realizar respaldos automáticos diarios de base de datos completa
+
+    RF-045: El sistema debe permitir recuperar respaldos manualmente por administrador
+
+    RF-046: El sistema debe permitir administrar usuarios (crear, modificar, desactivar)

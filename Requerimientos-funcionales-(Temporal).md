@@ -1,4 +1,4 @@
-Requerimientos Funcionales Corregidos (Unificados con Validaciones)
+# Requerimientos Funcionales Corregidos (Unificados con Validaciones)
 Autenticación y Seguridad
 
     RF-001: El sistema debe permitir a los usuarios autenticarse con credenciales (correo/usuario y contraseña)

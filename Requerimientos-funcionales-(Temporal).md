@@ -1,5 +1,9 @@
 # Requerimientos Funcionales Corregidos
 
+## Enunciado del profesor
+
+
+
 ## Autenticación y Seguridad
 
 **RF-001:** El sistema debe permitir a los usuarios autenticarse con credenciales (correo/usuario y contraseña)

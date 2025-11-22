@@ -1,13 +1,19 @@
 # Sistema de Gestión Veterinaria
-[![Python](https://img.shields.io/badge/Python-3.11+-yellow?style=for-the-badge&logo=python&logoColor=white&labelColor=101010)](https://python.org)
-[![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=green)](https://www.djangoproject.com/)
-[![HTML](https://img.shields.io/badge/CSS-%23663399?style=flat-square&logo=css&logoColor=white)
-[![CSS](https://img.shields.io/badge/CSS-blue?style=for-the-badge&logo=css3&logoColor=white&labelColor=101010)](https://developer.mozilla.org/es/docs/Web/CSS)
-[![JavaScript](https://img.shields.io/badge/JavaScript-yellow?style=for-the-badge&logo=javascript&logoColor=white&labelColor=101010)](https://developer.mozilla.org/es/docs/Web/JavaScript)
 
-**Versión:** 1.0  
-**Fecha:** Octubre 2025  
-**Autores:**  
-- Nicolás Alejandro Díaz Acosta  {
+Versión 1.0 · Octubre 2025
 
-PREFACIO
+Autor: Nicolás Alejandro Díaz Acosta
+
+## Contenido
+
+Capítulo | Descripción
+-- | --
+|[1. Introducción](./1.-Introducción.md)|Propósito, convenciones, alcance|
+|[2. Descripción General](./2.-Descripción-General.md)|Perspectiva, usuarios, entorno y restricciones|
+|[3. Requerimientos de Interfaces](./3.-Requerimientos-de-interfaces-externas.md)|UI, software y comunicaciones|
+|[4. Características del Sistema](./4.-Caracteristicas-del-sistema.md)|Historias de usuario por módulos|
+|[5. Requisitos No Funcionales](./5.-Requisitos-No-Funcionales.md)|Objetivos, restricciones y calidad|
+|[6. Requerimientos Funcionales](./6.-Requerimientos-Funcionales.md)|Lista detallada de RF agrupados|
+
+## Resumen
+Sistema web para digitalizar la gestión de citas, historiales clínicos y pacientes en una veterinaria. Involucra a administradores, veterinarios, personal administrativo y propietarios, con énfasis en disponibilidad, seguridad y eficiencia operativa.

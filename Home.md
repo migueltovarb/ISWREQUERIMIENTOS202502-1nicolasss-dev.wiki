@@ -90,8 +90,8 @@ Capítulo | Contenido
 El proyecto fue desarrollado por **Nicolás Alejandro Díaz Acosta**, estudiante de Ingeniería de Software.  
 Su labor se centró en la aplicación de metodologías de ingeniería de requisitos, el análisis estructurado de procesos veterinarios y la elaboración de documentación técnica siguiendo los estándares académicos e industriales.
 
-📧 **Contacto:** nicolas.diaz@campusucc.edu.co  
-🐙 **GitHub:** [@nicolasss-dev](https://github.com/nicolasss-dev)
+- **Contacto:** nicolas.diaz@campusucc.edu.co  
+- **GitHub:** [@nicolasss-dev](https://github.com/nicolasss-dev)
 
 **Versión:** 1.0  
 **Fecha:** Noviembre 2025
@@ -102,12 +102,12 @@ Su labor se centró en la aplicación de metodologías de ingeniería de requisi
 
 Sistema web para digitalizar la gestión de citas, historiales clínicos y pacientes en una veterinaria. Involucra a administradores, veterinarios, personal administrativo y propietarios, con énfasis en:
 
-✅ **Disponibilidad 24/7** para consultas y agendamiento  
-✅ **Seguridad de datos médicos** con cifrado AES-256 y HTTPS  
-✅ **Eficiencia operativa** con reducción del 70% en tiempos de registro  
-✅ **Trazabilidad completa** mediante logs de auditoría inmutables  
-✅ **Cumplimiento normativo** con Ley 1581/2012 (Habeas Data Colombia)  
-✅ **Experiencia de usuario optimizada** con interfaz responsiva y accesible
+- **Disponibilidad 24/7** para consultas y agendamiento  
+- **Seguridad de datos médicos** con cifrado AES-256 y HTTPS  
+- **Eficiencia operativa** con reducción del 70% en tiempos de registro  
+- **Trazabilidad completa** mediante logs de auditoría inmutables  
+- **Cumplimiento normativo** con Ley 1581/2012 (Habeas Data Colombia)  
+- **Experiencia de usuario optimizada** con interfaz responsiva y accesible
 
 ---
 

@@ -8,7 +8,7 @@ Autor: Nicolás Alejandro Díaz Acosta
 
 Capítulo | Descripción
 -- | --
-|[1. Introducción](./1.-Introducción.md)|Propósito, convenciones, alcance|
+|[1. Introducción](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1nicolasss-dev/wiki/1.-Introducci%C3%B3n)|Propósito, convenciones, alcance|
 |[2. Descripción General](./2.-Descripción-General.md)|Perspectiva, usuarios, entorno y restricciones|
 |[3. Requerimientos de Interfaces](./3.-Requerimientos-de-interfaces-externas.md)|UI, software y comunicaciones|
 |[4. Características del Sistema](./4.-Caracteristicas-del-sistema.md)|Historias de usuario por módulos|

@@ -44,6 +44,7 @@
 - [HU-018: Registro de Historiales Clínicos de Mascotas](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1nicolasss-dev/issues/22)
 - [HU-019: Consulta de Historiales Clínicos por Propietario](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1nicolasss-dev/issues/23)
 - [HU-020: Adjuntar Archivos al Historial Clínico](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1nicolasss-dev/issues/24)
+- [HU-035: Generar Certificado de Vacunación](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1nicolasss-dev/issues/66)
 
 ## Notificaciones
 

@@ -1,7 +1,5 @@
 # **Sistema de Gestión Veterinaria – MyDOG**
 
-![MyDOG Logo](C:/Users/Nicolas/.gemini/antigravity/brain/00dd9868-19cc-4a30-b8bf-aee0617249e1/mydog_logo.jpg)
-
 Este repositorio corresponde al desarrollo del proyecto **MyDOG**, realizado para la asignatura de **Ingeniería de Requisitos** del segundo semestre del programa de **Ingeniería de Software**.  
 El proyecto tiene como propósito aplicar los principios, técnicas y herramientas de análisis y documentación de requisitos en la creación de una solución orientada a la gestión de servicios veterinarios.
 

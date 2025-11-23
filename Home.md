@@ -1,6 +1,3 @@
-# **Sistema de Gestión Veterinaria – MyDOG**
-
-
 [![Python](https://img.shields.io/badge/Python-3-yellow?style=for-the-badge&logo=python&logoColor=white&labelColor=101010)](https://python.org)
 [![Django](https://img.shields.io/badge/Django-5.1.3-092E20?style=for-the-badge&logo=django&logoColor=white&labelColor=101010)](https://djangoproject.com)
 [![SQLite](https://img.shields.io/badge/SQLite-3-003B57?style=for-the-badge&logo=sqlite&logoColor=white&labelColor=101010)](https://sqlite.org)
@@ -11,6 +8,7 @@
 
 [![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white&labelColor=101010)](https://git-scm.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=101010)](https://github.com)
+# **Sistema de Gestión Veterinaria – MyDOG**
 
 Este repositorio corresponde al desarrollo del proyecto **MyDOG**, realizado para la asignatura de **Ingeniería de Requisitos** del segundo semestre del programa de **Ingeniería de Software**.  
 El proyecto tiene como propósito aplicar los principios, técnicas y herramientas de análisis y documentación de requisitos en la creación de una solución orientada a la gestión de servicios veterinarios.

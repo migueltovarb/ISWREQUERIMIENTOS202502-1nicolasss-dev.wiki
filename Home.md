@@ -72,6 +72,6 @@ Sistema web para digitalizar la gestión de citas, historiales clínicos y pacie
 
 ---
 
-**Palabras clave:** Gestión Veterinaria, Sistema de Información Clínica, Django, PostgreSQL, Historiales Clínicos Digitales, INVEST, Requisitos de Software, Ingeniería de Requisitos
+**Palabras clave:** Gestión Veterinaria, Sistema de Información Clínica, Django, SQLite, Historiales Clínicos Digitales, INVEST, Requisitos de Software, Ingeniería de Requisitos
 
 🐾

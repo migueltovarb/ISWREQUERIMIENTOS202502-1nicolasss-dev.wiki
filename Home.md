@@ -20,33 +20,6 @@ El sistema permitirá, en términos generales:
 
 ---
 
-## **Objetivo General**
-
-Diseñar y documentar un sistema de información que gestione integralmente los servicios de una veterinaria, garantizando la seguridad de los datos clínicos, la trazabilidad de la información médica y una usabilidad adecuada para sus diferentes tipos de usuarios (veterinarios, personal administrativo, propietarios y administradores).
-
----
-
-## **Objetivos Específicos**
-
-- Analizar los requisitos funcionales y no funcionales del sistema veterinario
-- Modelar los procesos, casos de uso y estructuras de datos del sistema
-- Diseñar interfaces responsivas que prioricen la claridad y facilidad de uso
-- Documentar cada fase del desarrollo mediante historias de usuario INVEST
-- Garantizar cumplimiento con normativas de protección de datos (Ley 1581/2012 - Habeas Data)
-
----
-
-## **Características Principales del Sistema**
-
-**Usabilidad:** Diseño intuitivo adaptado a dispositivos móviles, tablets y escritorio  
-**Seguridad:** Cifrado AES-256, HTTPS/TLS, control de acceso basado en roles (RBAC)  
-**Trazabilidad:** Registro inmutable de auditoría para todas las operaciones críticas  
-**Eficiencia:** Tiempos de respuesta ≤3 segundos, soporte para 100+ usuarios concurrentes  
-**Disponibilidad:** Uptime 99%, respaldos automáticos diarios, operación offline para emergencias  
-**Escalabilidad:** Arquitectura modular con API REST para futuras integraciones  
-
----
-
 ## **Stack Tecnológico**
 
 [![Python](https://img.shields.io/badge/Python-3-yellow?style=for-the-badge&logo=python&logoColor=white&labelColor=101010)](https://python.org)

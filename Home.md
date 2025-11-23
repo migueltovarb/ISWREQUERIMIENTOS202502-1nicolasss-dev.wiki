@@ -53,7 +53,7 @@ Diseñar y documentar un sistema de información que gestione integralmente los 
 
 [![Python](https://img.shields.io/badge/Python-3.10+-yellow?style=for-the-badge&logo=python&logoColor=white&labelColor=101010)](https://python.org)
 [![Django](https://img.shields.io/badge/Django-4.x+-092E20?style=for-the-badge&logo=django&logoColor=white&labelColor=101010)](https://djangoproject.com)
-[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-14+-336791?style=for-the-badge&logo=postgresql&logoColor=white&labelColor=101010)](https://postgresql.org)
+[![SQLite](https://img.shields.io/badge/SQLite-3.x+-003B57?style=for-the-badge&logo=sqlite&logoColor=white&labelColor=101010)](https://sqlite.org)
 
 [![HTML](https://img.shields.io/badge/HTML5-orange?style=for-the-badge&logo=html5&logoColor=white&labelColor=101010)](https://developer.mozilla.org/es/docs/Web/HTML)
 [![CSS](https://img.shields.io/badge/CSS3-blue?style=for-the-badge&logo=css3&logoColor=white&labelColor=101010)](https://developer.mozilla.org/es/docs/Web/CSS)
